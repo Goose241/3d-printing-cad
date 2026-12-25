@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"script",
+	"author":	"Antigravity",
+	"description":	{
+		"":	"Parametric 3D-Printable Earpad Adapter Ring: Starkey SM5400-BOTH-PTT Headset to SOULWIT Cooling Earpads for HyperX Cloud"
+	},
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}

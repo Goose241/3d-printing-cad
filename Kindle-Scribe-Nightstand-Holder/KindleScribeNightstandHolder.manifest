@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Antigravity CAD Assistant",
+  "description": {
+    "": "Generates a parametric 3D-printable nightstand holder for the 11-inch Kindle Scribe Colorsoft (with Premium Leather Folio), Kindle Click Bluetooth page turner, and Jabra earbuds."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
